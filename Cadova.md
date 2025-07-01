@@ -1,5 +1,3 @@
-# Cadova
-
 Welcome to the documentation for **Cadova**, a Swift-based DSL for creating precise, parametric 3D models — perfect for 3D printing, experimentation, and tooling.
 
 Cadova builds on the ideas of OpenSCAD, but replaces its limited language with the power and elegance of Swift. It’s inspired by SwiftUI and designed for developers who want a better way to build models through code. It's cross-platform and works on macOS, Linux and Windows.
