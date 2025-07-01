@@ -1,6 +1,6 @@
 **Cadova** is a Swift library for constructing 3D models programmatically — with a focus on 3D printing. It combines the precision and parametric nature of code-based modeling with the power and elegance of Swift as a modern programming language.
 
-Traditional CAD tools rely on complex UIs and disconnected parametric workflows. Cadova lets you describe geometry entirely in Swift, making models more flexible, maintainable, and expressive.
+Traditional CAD tools rely on complex UIs and disconnected parametric workflows. Cadova lets you describe geometry entirely in Swift, making models more flexible, maintainable, and expressive. It’s also open source, so you can dig into the internals or contribute improvements.
 
 If you've used tools like OpenSCAD, you'll recognize the core idea — but Cadova takes it further.
 
