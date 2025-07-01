@@ -7,18 +7,4 @@ Cadova builds on the ideas of OpenSCAD, but replaces its limited language with t
 These are the **conceptual** documentation pages — guides and explanations to help you understand how Cadova works, how to use it, and how to get the most out of it.  
 For code-level documentation, see the built-in **DocC** documentation available within the source code.
 
-Source code and more information can be found at [github.com/tomasf/Cadova](https://github.com/tomasf/Cadova).
-
----
-
-## 📚 Topics
-
-- [**Getting Started**](GettingStarted.md)
-- [Exporting Models](ExportingModels.md)
-- [Environment and Customization](EnvironmentAndCustomization.md)
-- [Concepts: Geometry, Shape2D, Shape3D](Concepts_Geometry.md)
-- [Vectors, Angles, Units](Concepts_Units.md)
-- [Segmentation and Precision](Concepts_Segmentation.md)
-- [Sweeping Geometry](Sweeping.md)
-- [Project Setup](ProjectSetup.md)
-- [Alignment and Coordinate Systems](Alignment.md)
+Read the [Getting Started](Getting-Started) page to learn how to start using Cadova. [What is Cadova?](What-is-Cadova%3F) explains more about Cadova and its advantages.
