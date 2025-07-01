@@ -1,6 +1,6 @@
-**Cadova** is a Swift library for constructing 3D models programmatically — primarily for 3D printing. It combines the precision and parametric nature of code-based modeling with the power and elegance of Swift as a modern programming language.
+**Cadova** is a Swift library for constructing 3D models programmatically — with a focus on 3D printing. It combines the precision and parametric nature of code-based modeling with the power and elegance of Swift as a modern programming language.
 
-Where traditional CAD tools often rely on complex UIs and disconnected parametric workflows, Cadova lets you describe geometry entirely in Swift, making your models more flexible, maintainable, and expressive.
+Traditional CAD tools rely on complex UIs and disconnected parametric workflows. Cadova lets you describe geometry entirely in Swift, making models more flexible, maintainable, and expressive.
 
 If you've used tools like OpenSCAD, you'll recognize the core idea — but Cadova takes it further.
 
@@ -8,7 +8,7 @@ If you've used tools like OpenSCAD, you'll recognize the core idea — but Cadov
 
 ## Why Cadova?
 
-OpenSCAD introduced the concept of code-driven modeling, which many developers and tinkerers love. But OpenSCAD also has serious limitations:
+OpenSCAD introduced the concept of code-driven modeling, which many developers and tinkerers love — but it comes with significant limitations:
 
 - A primitive language with weak support for abstraction or reuse  
 - Clunky syntax and lack of editor tooling  
@@ -52,9 +52,11 @@ Box(x: 10, y: 10, z: 5)
     }
 ```
 
-Under the hood, Cadova uses Manifold3D to build real, watertight meshes. Models can be exported in 3MF format and sent straight to your slicer or viewer.
+Under the hood, Cadova uses Manifold3D to build real, watertight meshes — meaning they’re printable and free from typical mesh errors. There is no preview mode; generated models are full 3MF files and can be sent straight to your slicer or viewer.
 
-Cadova also supports a macOS viewer app (Cadova Viewer) for real-time inspection.
+**Cadova Viewer** is a native macOS app for viewing Cadova models. It automatically reloads the view when the underlying file changes, making it fast and seamless to iterate on designs.
+
+Cadova also supports splitting models into named parts, which appear as separate objects in the 3MF file. This is useful in viewers, where individual parts can be shown or hidden, and especially powerful in slicers, where each part can have its own print settings — like infill, speed, or supports.
 
 ---
 
@@ -68,7 +70,7 @@ Cadova is:
 | Type Safety        | ❌             | ✅             |
 | Editor Support     | Limited       | Full Xcode / IDE support |
 | DSL Capabilities   | Basic         | Rich, SwiftUI-style |
-| Output Format      | STL           | 3MF           |
+| Colors             | For previews only | Real 3MF colors and materials |
 | Modeling Library   | Simple        | Extensible (e.g. `Helical`) |
 
 ---
