@@ -12,7 +12,7 @@ await Model("chamfer") {
 ## Swept text
 ![image](https://github.com/user-attachments/assets/4793a9e5-2ab5-49da-a6c3-bdf91ba62296)
 ```swift
-await Model("text") {
+await Model("swept-text") {
     Text("Cadova")
         .withFont("Futura", style: "Condensed Medium", size: 10)
         .wrappedAroundCircle(spanning: 230°..<310°)
