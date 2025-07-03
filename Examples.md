@@ -38,7 +38,7 @@ await Model("loft") {
 ## Circular overhang
 ![image](https://github.com/user-attachments/assets/991bd745-c62c-4ea0-a202-85b352c929ee)
 
-Using `overhangSafe(_:)` makes a circle or cylinder extend its shape to work better with FDM 3D printing. The shapes are extended in the right direction automatically, depending on the geometry's world transform, pointing downward for additive geometry and upward for subtractive geometry (holes).
+Using `overhangSafe(_:)` makes a circle or cylinder extend its shape to work better with FDM 3D printing. The shapes are extended in the right direction automatically, using the geometry's world transform, pointing downward for additive geometry and upward for subtractive geometry (holes).
 
 ```swift
 await Model("teardrop") {
