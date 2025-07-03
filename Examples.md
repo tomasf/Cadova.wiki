@@ -9,6 +9,21 @@ await Model("chamfer") {
 }
 ```
 
+## Colors and materials
+![image](https://github.com/user-attachments/assets/568c1737-c59b-483f-bda0-ddad62abd1f6)
+```swift
+await Model("stack-materials") {
+    Stack(.x, spacing: 2, alignment: .center, .bottom) {
+        Sphere(diameter: 10)
+            .colored(.darkOrange)
+        Cylinder(diameter: 8, height: 12)
+            .withMaterial(.glossyPlastic(.mediumSeaGreen))
+        Box(x: 12, y: 8, z: 15)
+            .withMaterial(.steel)
+    }
+}
+```
+
 ## Swept text
 ![image](https://github.com/user-attachments/assets/4793a9e5-2ab5-49da-a6c3-bdf91ba62296)
 ```swift
