@@ -1,3 +1,14 @@
+## Chamfer
+![image](https://github.com/user-attachments/assets/a937804d-0cc1-4daf-a2b1-4df1a20eeb8a)
+```swift
+await Model("chamfer") {
+    Circle(diameter: 12)
+        .clonedAt(x: 8)
+        .rounded(insideRadius: 2)
+        .extruded(height: 7, topEdge: .chamfer(depth: 2))
+}
+```
+
 ## Swept text
 ![image](https://github.com/user-attachments/assets/4793a9e5-2ab5-49da-a6c3-bdf91ba62296)
 ```swift
