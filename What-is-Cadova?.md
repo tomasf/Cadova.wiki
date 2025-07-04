@@ -57,7 +57,7 @@ await Model("getting-started") {
 }
 ```
 
-Under the hood, Cadova uses Manifold3D to build real, watertight meshes — meaning they’re printable and free from typical mesh errors. There is no preview mode; generated models are full 3MF files and can be sent straight to your slicer or viewer.
+Under the hood, Cadova uses [Manifold](https://github.com/elalish/manifold) to build real, watertight meshes — meaning they’re printable and free from typical mesh errors. There is no preview mode; generated models are full 3MF files and can be sent straight to your slicer or viewer.
 
 **Cadova Viewer** is a native macOS app for viewing Cadova models. It automatically reloads the view when the underlying file changes, making it fast and seamless to iterate on designs.
 
