@@ -49,6 +49,8 @@ let package = Package(
 
 Edit `main.swift`:
 
+<img src="https://github.com/user-attachments/assets/1da46b89-437e-4d52-ab4b-c81a4cc6cbc9" width="527" align="right">
+
 ```swift
 import Cadova
 
@@ -65,7 +67,7 @@ Run it in your IDE or on the command line using `swift run`. This will generate 
 
 On macOS, using **Cadova Viewer** is recommended for the best experience. It will automatically reload the view when the model file changes.
 
----
+
 
 [swift]: https://swift.org/download/
 [xcode]: https://developer.apple.com/xcode/
