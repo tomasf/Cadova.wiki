@@ -1,7 +1,7 @@
 <br clear="both"/>
 
 ## Chamfer
-<img src="https://github.com/user-attachments/assets/a937804d-0cc1-4daf-a2b1-4df1a20eeb8a" width="527" align="right">
+<img src="https://github.com/user-attachments/assets/a937804d-0cc1-4daf-a2b1-4df1a20eeb8a" width="400" align="right">
 
 ```swift
 await Model("chamfer") {
@@ -15,7 +15,7 @@ await Model("chamfer") {
 <br clear="both"/>
 
 ## Colors and materials
-<img src="https://github.com/user-attachments/assets/568c1737-c59b-483f-bda0-ddad62abd1f6" width="527" align="right">
+<img src="https://github.com/user-attachments/assets/568c1737-c59b-483f-bda0-ddad62abd1f6" width="400" align="right">
 
 ```swift
 await Model("stack-materials") {
@@ -33,7 +33,7 @@ await Model("stack-materials") {
 <br clear="both"/>
 
 ## Swept text
-<img src="https://github.com/user-attachments/assets/4793a9e5-2ab5-49da-a6c3-bdf91ba62296" width="527" align="right">
+<img src="https://github.com/user-attachments/assets/4793a9e5-2ab5-49da-a6c3-bdf91ba62296" width="400" align="right">
 
 ```swift
 await Model("swept-text") {
@@ -53,7 +53,7 @@ await Model("swept-text") {
 <br clear="both"/>
 
 ## Loft
-<img src="https://github.com/user-attachments/assets/734cf8c9-746d-43c4-a43a-a9c5bea17958" width="527" align="right">
+<img src="https://github.com/user-attachments/assets/734cf8c9-746d-43c4-a43a-a9c5bea17958" width="400" align="right">
 
 ```swift
 await Model("loft") {
@@ -79,7 +79,7 @@ await Model("loft") {
 <br clear="both"/>
 
 ## Circular overhang
-<img src="https://github.com/user-attachments/assets/991bd745-c62c-4ea0-a202-85b352c929ee" width="527" align="right">
+<img src="https://github.com/user-attachments/assets/991bd745-c62c-4ea0-a202-85b352c929ee" width="400" align="right">
 
 ```swift
 await Model("circular-overhang") {
