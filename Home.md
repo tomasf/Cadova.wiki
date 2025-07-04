@@ -7,5 +7,4 @@ For code-level documentation, see the built-in **DocC** documentation available 
 
 Read the [Getting Started](Getting-Started) page to learn how to start using Cadova. [What is Cadova?](What-is-Cadova%3F) explains more about Cadova and its advantages.
 
-
-![image](https://github.com/user-attachments/assets/d31f3251-235c-4751-97e4-354d66276f1e)
+![image](https://github.com/user-attachments/assets/79046b6d-939e-468f-ab20-1db760d92cbf)
