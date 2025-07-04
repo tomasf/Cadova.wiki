@@ -54,7 +54,7 @@ Edit `main.swift`:
 ```swift
 import Cadova
 
-await Model("gadget") {
+await Model("gizmo") {
     Box([10, 10, 5])
         .subtracting {
             Sphere(diameter: 10)
