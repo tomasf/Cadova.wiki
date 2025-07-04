@@ -8,6 +8,8 @@ If you've used tools like OpenSCAD, you'll recognize the core idea — but Cadov
 
 ## Why Cadova?
 
+<img src="https://github.com/user-attachments/assets/3e93575d-681f-4eb0-ae27-8d2976184b7e" width="500" align="right">
+
 OpenSCAD introduced the concept of code-driven modeling, which many developers and tinkerers love — but it comes with significant limitations:
 
 - A primitive language with weak support for abstraction or reuse  
@@ -22,10 +24,9 @@ Cadova takes the same core idea — building 3D models with code — but replace
 - ✅ Strong editor support: autocomplete, navigation, refactoring, and debugging  
 - ✅ A foundation for building higher-level modeling libraries and tools  
 
-> You could think of Cadova as a kind of “SwiftUI for CAD” — although it’s still early days.
+<br clear="both"/>
 
 ---
-
 ## Who is it for?
 
 Cadova is for programmers who want to design physical objects. Most users are:
@@ -41,15 +42,19 @@ If you know Swift (or want to learn), and you want to build 3D models in a progr
 
 ## How is it used?
 
+<img src="https://github.com/user-attachments/assets/8da6b067-7c09-4d9a-8f5f-c327edc56b4a" width="500" align="right">
+
 Here’s a simple example of a parametric model:
 
 ```swift
-Box(x: 10, y: 10, z: 5)
-    .applyingTopEdgeProfile(.fillet(radius: 1))
-    .subtracting {
-        Cylinder(radius: 1, height: 10)
-            .translated(x: 5, y: 5)
-    }
+await Model("getting-started") {
+    Box(x: 10, y: 10, z: 5)
+        .applyingEdgeProfile(.fillet(radius: 1), to: .top)
+        .subtracting {
+            Cylinder(radius: 1, height: 10)
+                .translated(x: 5, y: 5)
+        }
+}
 ```
 
 Under the hood, Cadova uses Manifold3D to build real, watertight meshes — meaning they’re printable and free from typical mesh errors. There is no preview mode; generated models are full 3MF files and can be sent straight to your slicer or viewer.
