@@ -8,7 +8,7 @@ If you've used tools like OpenSCAD, you'll recognize the core idea — but Cadov
 
 ## Why Cadova?
 
-<img src="https://github.com/user-attachments/assets/3e93575d-681f-4eb0-ae27-8d2976184b7e" width="400" align="right">
+<img src="https://github.com/user-attachments/assets/3e93575d-681f-4eb0-ae27-8d2976184b7e" width="350" align="right">
 
 OpenSCAD introduced the concept of code-driven modeling, which many developers and tinkerers love — but it comes with significant limitations:
 
@@ -42,7 +42,7 @@ If you know Swift (or want to learn), and you want to build 3D models in a progr
 
 ## How is it used?
 
-<img src="https://github.com/user-attachments/assets/8da6b067-7c09-4d9a-8f5f-c327edc56b4a" width="400" align="right">
+<img src="https://github.com/user-attachments/assets/8da6b067-7c09-4d9a-8f5f-c327edc56b4a" width="350" align="right">
 
 Here’s a simple example of a parametric model:
 
