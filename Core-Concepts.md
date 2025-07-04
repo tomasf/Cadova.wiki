@@ -126,7 +126,3 @@ Angles are represented by the `Angle` type, which includes:
 - Trigonometric functions like `sin`, `cos`, `atan2` that accept and return `Angle`
 
 It’s important to understand that `Angle` represents an abstract angle — not degrees specifically.
-
----
-
-Want to learn more about how to create a full model and write it to disk? Check out [Exporting Models](ExportingModels.md) or explore advanced tools like [`swept(...)`](./) and `Helical` for threaded geometry.
