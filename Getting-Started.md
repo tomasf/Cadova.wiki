@@ -31,7 +31,7 @@ let package = Package(
     name: "gizmo",
     platforms: [.macOS(.v14)],
     dependencies: [
-        .package(url: "https://github.com/tomasf/Cadova.git", upToNextMinor(from: "0.1.0")),
+        .package(url: "https://github.com/tomasf/Cadova.git", .upToNextMinor(from: "0.1.0")),
     ],
     targets: [
         .executableTarget(
