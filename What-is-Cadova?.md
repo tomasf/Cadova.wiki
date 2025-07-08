@@ -8,7 +8,7 @@ If you've used tools like OpenSCAD, you'll recognize the core idea — but Cadov
 
 ## Why Cadova?
 
-<img src="https://github.com/user-attachments/assets/3e93575d-681f-4eb0-ae27-8d2976184b7e" width="350" align="right">
+<img src="https://github.com/user-attachments/assets/624c2608-83c5-4829-82ab-dc68a3aa0b4c" width="350" align="right">
 
 OpenSCAD introduced the concept of code-driven modeling, which many developers and tinkerers love — but it comes with significant limitations:
 
