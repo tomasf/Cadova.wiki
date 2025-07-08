@@ -1,8 +1,4 @@
-# Core Concepts in Cadova
-
 To use Cadova effectively, it helps to understand how it models geometry, how you build and combine shapes, and how to think about units and dimensions. If you’re familiar with SwiftUI, you’ll find that Cadova shares a similar declarative and compositional style.
-
----
 
 ## Geometry: The Building Block
 
@@ -22,8 +18,6 @@ struct MyThing: Shape3D {
 ```
 
 Just like `View` in SwiftUI, a `Shape` is a lightweight value type that acts as a description of how geometry should be built. Instances can be composed, transformed, passed around, and reused.
-
----
 
 ## Composition and Transformation
 
@@ -65,8 +59,6 @@ Model("myModel") {
 }
 ```
 
----
-
 ## Reuse and Abstraction
 
 The recommended way to build reusable components is by defining new types that conform to `Shape2D` or `Shape3D`. This makes your geometry composable and clean:
@@ -83,8 +75,6 @@ struct Bracket: Shape3D {
 
 However, this isn't always necessary. Because geometries are just values, it's often fine to use functions that return geometry, especially for small or parameterized components. The system is flexible — use whatever feels practical.
 
----
-
 ## 2D vs 3D Modeling
 
 Cadova supports both 2D and 3D workflows. You can:
@@ -97,32 +87,3 @@ Cadova supports both 2D and 3D workflows. You can:
 - Model directly in 3D using primitives like `Sphere`, `Box`, `Cylinder`
 
 You can also convert 3D shapes into 2D via slicing or projection, but this is less common. The choice depends on your use case — both approaches are fully supported and can be combined as needed.
-
----
-
-## Vectors and Positioning
-
-Cadova uses `Vector2D` and `Vector3D` types to represent positions, sizes, and displacements in 2D and 3D space. These are used in many APIs, for example:
-
-```swift
-Box(size: Vector3D(10, 20, 30))
-```
-
-They support familiar arithmetic operations like addition, subtraction, and scaling, and can be passed to `.transformed(...)` and other methods for convenience.
-
-Other geometric types like `Direction`, `Line`, and `Plane` are also available, though not typically needed in everyday modeling.
-
----
-
-## Units and Precision
-
-Cadova uses **millimeters** as its universal unit of length. All distances and coordinates are represented using `Double`.
-
-Angles are represented by the `Angle` type, which includes:
-
-- The `°` suffix (e.g. `90°`, `180°`)
-- Initializers from degrees, radians, or turns
-- Arithmetic operators (`+`, `-`, `*`, `/`)
-- Trigonometric functions like `sin`, `cos`, `atan2` that accept and return `Angle`
-
-It’s important to understand that `Angle` represents an abstract angle — not degrees specifically.
