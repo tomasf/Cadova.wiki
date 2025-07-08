@@ -2,31 +2,28 @@
 
 Traditional CAD tools rely on complex UIs and disconnected parametric workflows. Cadova lets you describe geometry entirely in Swift, making models more flexible, maintainable, and expressive. It’s also open source, so you can dig into the internals or contribute improvements.
 
-If you've used tools like OpenSCAD, you'll recognize the core idea — but Cadova takes it further.
-
----
+If you've used tools like OpenSCAD, you'll recognize the core idea, but Cadova takes it further.
 
 ## Why Cadova?
 
 <img src="https://github.com/user-attachments/assets/624c2608-83c5-4829-82ab-dc68a3aa0b4c" width="350" align="right">
 
-OpenSCAD introduced the concept of code-driven modeling, which many developers and tinkerers love — but it comes with significant limitations:
+OpenSCAD introduced the concept of code-driven modeling, which many developers and tinkerers love, but it comes with significant limitations:
 
 - A primitive language with weak support for abstraction or reuse  
 - Clunky syntax and lack of editor tooling  
 - Limited control structures and data types  
 
-Cadova takes the same core idea — building 3D models with code — but replaces the custom language with **Swift**, a modern language known for safety, clarity, and powerful DSL support. With Cadova, you get:
+Cadova takes the same core idea, building 3D models with code, but replaces the custom language with *Swift*, a modern language known for safety, clarity, and powerful DSL support. With Cadova, you get:
 
-- ✅ A real programming language — no new syntax or learning curve if you already use Swift  
-- ✅ Clean, readable code that mirrors the structure of your model  
-- ✅ Precise, parametric control  
-- ✅ Strong editor support: autocomplete, navigation, refactoring, and debugging  
-- ✅ A foundation for building higher-level modeling libraries and tools  
+- A real programming language; no new syntax or learning curve if you already use Swift  
+- Clean, readable code that mirrors the structure of your model  
+- Precise, parametric control  
+- Strong editor support: autocomplete, navigation, refactoring, and debugging  
+- A foundation for building higher-level modeling libraries and tools  
 
 <br clear="both"/>
 
----
 ## Who is it for?
 
 Cadova is for programmers who want to design physical objects. Most users are:
@@ -36,9 +33,7 @@ Cadova is for programmers who want to design physical objects. Most users are:
 - People building custom mechanical parts  
 - Educators teaching geometry, 3D math, or manufacturing concepts  
 
-If you know Swift (or want to learn), and you want to build 3D models in a programmable, repeatable way — Cadova is for you.
-
----
+If you know Swift (or want to learn), and you want to build 3D models in a programmable, repeatable way, Cadova is for you.
 
 ## How is it used?
 
@@ -57,34 +52,13 @@ await Model("getting-started") {
 }
 ```
 
-Under the hood, Cadova uses [Manifold](https://github.com/elalish/manifold) to build real, watertight meshes — meaning they’re printable and free from typical mesh errors. There is no preview mode; generated models are full 3MF files and can be sent straight to your slicer or viewer.
-
-**Cadova Viewer** is a native macOS app for viewing Cadova models. It automatically reloads the view when the underlying file changes, making it fast and seamless to iterate on designs.
+Under the hood, Cadova uses [Manifold](https://github.com/elalish/manifold) to build real, watertight meshes, meaning they’re printable and free from typical mesh errors. There is no preview mode; generated models are full 3MF files and can be sent straight to your slicer or viewer. [Cadova Viewer](https://github.com/tomasf/CadovaViewer) is a native macOS app for viewing Cadova models. It automatically reloads the view when the underlying file changes, making it fast and seamless to iterate on designs.
 
 Cadova also supports splitting models into named parts, which appear as separate objects in the 3MF file. This is useful in viewers, where individual parts can be shown or hidden, and especially powerful in slicers, where each part can have its own print settings — like infill, speed, or supports.
-
----
-
-## How is it different?
-
-Cadova is:
-
-| Feature            | OpenSCAD      | Cadova        |
-|--------------------|---------------|---------------|
-| Language           | Custom        | Swift         |
-| Type Safety        | ❌             | ✅             |
-| Editor Support     | Limited       | Full Xcode / IDE support |
-| DSL Capabilities   | Basic         | Rich, SwiftUI-style |
-| Colors             | For previews only | Real 3MF colors and materials |
-| Modeling Library   | Simple        | Extensible (e.g. `Helical`) |
-
----
 
 ## Platform Support
 
 Cadova is cross-platform and runs on macOS, Linux, and Windows.
-
----
 
 ## What's next?
 
