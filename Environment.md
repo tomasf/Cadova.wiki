@@ -34,6 +34,8 @@ Box(2)
     .readingEnvironment(\.tolerance) { box, tolerance in
         box.resized(x: 1 + tolerance)
     }
+    // ...
+    .withTolerance(0.5)
 ```
 
 Use this when you want to adjust an existing geometry based on the environment context.
@@ -49,6 +51,11 @@ struct MyShape: Shape3D {
     var body: any Geometry3D {
         Box(x: 10.0 + tolerance, y: 12.0 + tolerance, z: 4)
     }
+}
+
+await Model("shape") {
+    MyShape()
+        .withTolerance(0.3)
 }
 ```
 
