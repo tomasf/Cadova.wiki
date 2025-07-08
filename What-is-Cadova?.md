@@ -37,7 +37,7 @@ If you know Swift (or want to learn), and you want to build 3D models in a progr
 
 ## How is it used?
 
-<img src="https://github.com/user-attachments/assets/8da6b067-7c09-4d9a-8f5f-c327edc56b4a" width="350" align="right">
+<img src="https://github.com/user-attachments/assets/50f4c747-3bb9-49d5-8e76-561e8e13f8b0" width="350" align="right">
 
 Here’s a simple example of a parametric model:
 
