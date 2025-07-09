@@ -52,7 +52,7 @@ await Model("getting-started") {
 
 Under the hood, Cadova uses [Manifold](https://github.com/elalish/manifold) to build real, watertight meshes, meaning they’re printable and free from typical mesh errors. There is no preview mode; generated models are full 3MF files and can be sent straight to your slicer or viewer.
 
-Cadova also supports splitting models into named parts, which appear as separate objects in the 3MF file. This is useful in viewers, where individual parts can be shown or hidden, and especially powerful in slicers, where each part can have its own print settings — like infill, speed, or supports.
+Cadova also supports splitting models into named [parts](Working-with-Parts), which appear as separate objects in the 3MF file. This is useful in viewers, where individual parts can be shown or hidden, and especially powerful in slicers, where each part can have its own print settings — like infill, speed, or supports.
 
 ## What Cadova isn't
 
