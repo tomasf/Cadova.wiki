@@ -4,8 +4,8 @@ To use Cadova effectively, it helps to understand how it models geometry, how yo
 
 At the heart of Cadova is the `Geometry` protocol. This protocol is generic over a type called `Dimensionality`, which distinguishes between 2D and 3D geometries. Most of the time, though, you’ll interact with the type aliases:
 
-- `Geometry2D` – for two-dimensional geometry
-- `Geometry3D` – for three-dimensional geometry
+- `Geometry2D`, for two-dimensional geometry
+- `Geometry3D`, for three-dimensional geometry
 
 When you create your own geometry types, you typically conform to either `Shape2D` or `Shape3D`, which conform to `Geometry`, and implement the `body` property:
 
@@ -17,7 +17,7 @@ struct MyThing: Shape3D {
 }
 ```
 
-Just like `View` in SwiftUI, a `Shape` is a lightweight value type that acts as a description of how geometry should be built. Instances can be composed, transformed, passed around, and reused.
+Just like `View` in SwiftUI, a `Geometry` is a lightweight value type that acts as a description of how geometry should be built. Instances can be composed, transformed, passed around, and reused.
 
 ## Composition and Transformation
 
@@ -27,7 +27,7 @@ Cadova models are typically constructed by combining and transforming simpler sh
 - `.subtracting { ... }`
 - `.intersecting { ... }`
 
-…or their freestanding equivalents:
+...or their freestanding equivalents:
 
 ```swift
 Union {
@@ -77,13 +77,8 @@ However, this isn't always necessary. Because geometries are just values, it's o
 
 ## 2D vs 3D Modeling
 
-Cadova supports both 2D and 3D workflows. You can:
+Cadova supports both 2D and 3D workflows. You can either start in 2D (e.g. `Rectangle`, `Polygon`) and extrude to 3D or model directly in 3D using primitives like `Sphere`, `Box`, and `Cylinder`.
 
-- Start in 2D (e.g. `Rectangle`, `Polygon`) and:
-  - `.extruded(height:)` into 3D
-  - `.revolved(in:)` around the Z axis, over a range of angles (e.g. `0°..<90°`)
-  - `.swept(...)` along a 3D path
+Cadova models always represent physical geometry with volume (in 3D) or area (in 2D). There are no zero-thickness surfaces, edges, or points in the final output. Even if you define something like a plane or a curve, once it becomes part of a shape, it gains measurable size.
 
-- Model directly in 3D using primitives like `Sphere`, `Box`, `Cylinder`
-
-You can also convert 3D shapes into 2D via slicing or projection, but this is less common. The choice depends on your use case — both approaches are fully supported and can be combined as needed.
+Many operations are available for both 2D and 3D geometries, but some are specific to one or the other. Since `Geometry2D` and `Geometry3D` are distinct types, they cannot be used interchangeably. To convert 2D shapes into 3D, use an extrusion method like `.extruded(height:)`, `.revolved(in:)`, or `.swept(along:)`. Converting 3D into 2D is less common, but possible with operations like `.projected()` or `.sliced(...)`.
