@@ -81,7 +81,7 @@ Cadova supports both 2D and 3D workflows. You can:
 
 - Start in 2D (e.g. `Rectangle`, `Polygon`) and:
   - `.extruded(height:)` into 3D
-  - `.revolve(in:)` around the Z axis, over a range of angles (e.g. `0°..<90°`)
+  - `.revolved(in:)` around the Z axis, over a range of angles (e.g. `0°..<90°`)
   - `.swept(...)` along a 3D path
 
 - Model directly in 3D using primitives like `Sphere`, `Box`, `Cylinder`
