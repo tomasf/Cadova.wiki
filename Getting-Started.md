@@ -2,15 +2,9 @@
 
 > tl;dr: Create a new executable Swift package with Cadova as a dependency, import it, define your geometry inside `Model(...) { ... }` and run the program to generate a 3MF file.
 
----
-
 ## 1. Install Swift
 
-If you're on macOS, the easiest path is to [install the latest version of Xcode][xcode].
-
-For Windows and Linux, install Swift directly from [swift.org][swift]. We also recommend [VS Code][vscode] with the [Swift extension][swift-extension] for a smooth editing experience.
-
----
+If you're on macOS, the easiest path is to [install the latest version of Xcode][xcode]. For Windows and Linux, install Swift directly from [swift.org][swift]. We also recommend [VS Code][vscode] with the [Swift extension][swift-extension] for a smooth editing experience.
 
 ## 2. Create a new Swift executable package
 
@@ -19,8 +13,6 @@ mkdir gizmo
 cd gizmo
 swift package init --type executable
 ```
-
----
 
 ## 3. Add Cadova as a dependency
 
@@ -43,13 +35,11 @@ let package = Package(
 )
 ```
 
----
-
 ## 4. Use Cadova
 
 Edit `main.swift`:
 
-<img src="https://github.com/user-attachments/assets/1da46b89-437e-4d52-ab4b-c81a4cc6cbc9" width="527" align="right">
+<img src="https://github.com/user-attachments/assets/110718be-2d9c-4c7b-886a-af4b3b78748d" width="400" align="right">
 
 ```swift
 import Cadova
@@ -65,9 +55,7 @@ await Model("gizmo") {
 
 Run it in your IDE or on the command line using `swift run`. This will generate a `gizmo.3mf` file in the current directory. You can open it in your slicer or viewer.
 
-On macOS, using **Cadova Viewer** is recommended for the best experience. It will automatically reload the view when the model file changes.
-
-
+On macOS, using [Cadova Viewer](https://github.com/tomasf/CadovaViewer) is recommended for the best experience. It will automatically reload the view when the model file changes.
 
 [swift]: https://swift.org/download/
 [xcode]: https://developer.apple.com/xcode/
