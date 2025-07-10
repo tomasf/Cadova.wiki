@@ -1,5 +1,3 @@
-<br clear="both"/>
-
 ## Chamfer
 <img src="https://github.com/user-attachments/assets/43e27ad2-0d0f-409f-a126-032933f2a6e5" width="400" align="right">
 
@@ -11,7 +9,6 @@ await Model("chamfer") {
         .extruded(height: 7, topEdge: .chamfer(depth: 2))
 }
 ```
-
 <br clear="both"/>
 
 ## Colors and materials
@@ -29,7 +26,6 @@ await Model("stack-materials") {
     }
 }
 ```
-
 <br clear="both"/>
 
 ## Swept text
@@ -49,7 +45,6 @@ await Model("swept-text") {
         })
 }
 ```
-
 <br clear="both"/>
 
 ## Loft
@@ -75,7 +70,6 @@ await Model("loft") {
     }
 }
 ```
-
 <br clear="both"/>
 
 ## Circular overhang
