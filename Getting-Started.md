@@ -6,7 +6,7 @@
 
 If you're on macOS, the easiest path is to [install the latest version of Xcode][xcode].
 
-For Windows and Linux, install Swift directly from [swift.org][swift]. We also recommend [VS Code][vscode] with the [Swift extension][swift-extension] for a smooth editing experience.
+For Windows and Linux, install Swift directly from [swift.org][swift]. We also recommend [VS Code][vscode] with the [Swift extension][swift-extension] for a smooth editing experience. On Linux, the Fontconfig library is required; install it with `sudo apt-get install libfontconfig1-dev`.
 
 ## 2. Create a new Swift executable package
 
