@@ -21,6 +21,9 @@ swift package init --type executable
 Edit `Package.swift`:
 
 ```swift
+// swift-tools-version: 6.0
+import PackageDescription
+
 let package = Package(
     name: "gizmo",
     platforms: [.macOS(.v14)],
