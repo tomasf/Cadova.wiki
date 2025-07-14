@@ -44,7 +44,7 @@ let package = Package(
 
 Edit `main.swift`:
 
-<img src="https://github.com/user-attachments/assets/110718be-2d9c-4c7b-886a-af4b3b78748d" width="400" align="right">
+<img src="https://github.com/user-attachments/assets/110718be-2d9c-4c7b-886a-af4b3b78748d" width="40%" align="right">
 
 ```swift
 import Cadova
