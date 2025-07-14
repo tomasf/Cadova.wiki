@@ -1,5 +1,5 @@
 ## Chamfer
-<img src="https://github.com/user-attachments/assets/43e27ad2-0d0f-409f-a126-032933f2a6e5" width="400" align="right">
+<img src="https://github.com/user-attachments/assets/43e27ad2-0d0f-409f-a126-032933f2a6e5" width="40%" align="right">
 
 ```swift
 await Model("chamfer") {
@@ -12,7 +12,7 @@ await Model("chamfer") {
 <br clear="both"/>
 
 ## Colors and materials
-<img src="https://github.com/user-attachments/assets/9a2fbfa9-f8da-4fc6-9c76-9df9d39f267a" width="400" align="right">
+<img src="https://github.com/user-attachments/assets/9a2fbfa9-f8da-4fc6-9c76-9df9d39f267a" width="40%" align="right">
 
 ```swift
 await Model("stack-materials") {
@@ -29,7 +29,7 @@ await Model("stack-materials") {
 <br clear="both"/>
 
 ## Swept text
-<img src="https://github.com/user-attachments/assets/0ecaf146-a025-4829-ac5c-581ff1fbeb59" width="400" align="right">
+<img src="https://github.com/user-attachments/assets/0ecaf146-a025-4829-ac5c-581ff1fbeb59" width="40%" align="right">
 
 ```swift
 await Model("swept-text") {
@@ -48,7 +48,7 @@ await Model("swept-text") {
 <br clear="both"/>
 
 ## Loft
-<img src="https://github.com/user-attachments/assets/7f1900ba-43b5-4444-9765-76bed945977d" width="400" align="right">
+<img src="https://github.com/user-attachments/assets/7f1900ba-43b5-4444-9765-76bed945977d" width="40%" align="right">
 
 ```swift
 await Model("loft") {
@@ -73,7 +73,7 @@ await Model("loft") {
 <br clear="both"/>
 
 ## Circular overhang
-<img src="https://github.com/user-attachments/assets/4b61e227-708b-4746-bcd4-760c2bad5448" width="400" align="right">
+<img src="https://github.com/user-attachments/assets/4b61e227-708b-4746-bcd4-760c2bad5448" width="40%" align="right">
 
 ```swift
 await Model("circular-overhang") {
@@ -97,7 +97,7 @@ await Model("circular-overhang") {
 Using `overhangSafe(_:)` makes a circle or cylinder extend its shape to work better with FDM 3D printing. The shapes are extended in the right direction automatically, using the geometry's world transform, pointing downward for additive geometry and upward for subtractive geometry (holes).
 
 ## Table
-<img src="https://github.com/user-attachments/assets/481cd0fa-0f1c-450d-bdaf-e76f7f99ba9e" width="400" align="right">
+<img src="https://github.com/user-attachments/assets/481cd0fa-0f1c-450d-bdaf-e76f7f99ba9e" width="40%" align="right">
 
 ```swift
 await Model("table") {
