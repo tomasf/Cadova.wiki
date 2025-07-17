@@ -62,6 +62,8 @@ Run it in your IDE or on the command line using `swift run`. This will generate 
 
 On macOS, using [Cadova Viewer](https://github.com/tomasf/CadovaViewer) is recommended for the best experience. It will automatically reload the view when the model file changes.
 
+To speed up the setup of a new model package, you can use the [template GitHub repo](https://github.com/tomasf/cadova-model-template).
+
 [swift]: https://swift.org/download/
 [xcode]: https://developer.apple.com/xcode/
 [vscode]: https://code.visualstudio.com/
