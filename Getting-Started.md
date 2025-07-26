@@ -1,5 +1,3 @@
-# Getting Started
-
 > tl;dr: Create a new executable Swift package with Cadova as a dependency, import it, define your geometry inside `Model(...) { ... }` and run the program to generate a 3MF file.
 
 ## 1. Install Swift
