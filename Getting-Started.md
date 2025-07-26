@@ -62,7 +62,7 @@ On macOS, using [Cadova Viewer](https://github.com/tomasf/CadovaViewer) is recom
 
 To speed up the setup of a new model package, you can use the [template GitHub repo](https://github.com/tomasf/cadova-model-template).
 
-[swift]: https://swift.org/download/
+[swift]: https://www.swift.org/install/
 [xcode]: https://developer.apple.com/xcode/
 [vscode]: https://code.visualstudio.com/
 [swift-extension]: https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode
