@@ -65,4 +65,4 @@ To speed up the setup of a new model package, you can use the [template GitHub r
 [swift]: https://swift.org/download/
 [xcode]: https://developer.apple.com/xcode/
 [vscode]: https://code.visualstudio.com/
-[swift-extension]: https://marketplace.visualstudio.com/items?itemName=sswg.swift-lang
+[swift-extension]: https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode
