@@ -115,10 +115,9 @@ await Model("table") {
     }
     .translated(size / 2, z: 0)
     .symmetry(over: .xy)
-    .replaced { legs in
-        legs
-        legs.sliced(atZ: height - 1e-6)
-            .extruded(height: topThickness)
+    .sliced(atZ: height - 1e-6) { base, slice in
+        base
+        slice.extruded(height: topThickness)
             .convexHull()
             .translated(z: height)
     }
