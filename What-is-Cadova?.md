@@ -42,7 +42,7 @@ Here’s a simple example of a parametric model:
 ```swift
 await Model("getting-started") {
     Box(x: 10, y: 10, z: 5)
-        .applyingEdgeProfile(.fillet(radius: 1), to: .top)
+        .cuttingEdgeProfile(.fillet(radius: 1), on: .top)
         .subtracting {
             Cylinder(radius: 1, height: 10)
                 .translated(x: 5, y: 5)
