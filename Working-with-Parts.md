@@ -35,7 +35,7 @@ Calling `.inPart(named:)` **detaches the geometry from the main model**. It does
 - You *cannot union, subtract, or modify* the part further after applying `.inPart(named:)`
 - The geometry is extracted and stored in an out-of-band registry of named parts
 
-This behavior is by design, ensuring that parts remain isolated and well-defined in the output.
+This behavior is by design, ensuring that parts remain isolated and well-defined in the output. Note that using measurement methods *will* include separated parts by default. There are also a number of methods to work with parts, for operations such as modification and removal.
 
 ## Transform Propagation
 
