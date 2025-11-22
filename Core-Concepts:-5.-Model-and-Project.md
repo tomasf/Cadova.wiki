@@ -36,7 +36,7 @@ This offers several benefits:
 
 - Models are evaluated in parallel, speeding up builds.
 - You can set a common *root directory* for the models.
-- You can apply default *environment values* to all models by passing an `environment` block after the model body.
+- You can apply default *environment values* to all models by passing an `environment` block after the project body.
 
 ```swift
 await Project(root: "~/Desktop/Garden Tools") {
