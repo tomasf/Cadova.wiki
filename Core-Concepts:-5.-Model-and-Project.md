@@ -36,14 +36,20 @@ This offers several benefits:
 
 - Models are evaluated in parallel, speeding up builds.
 - You can set a common *root directory* for the models.
-- You can apply default *environment values* to all models by passing an `environment` block after the project body.
+- You can apply default *environment values* to all models by using Environment directives in the project builder.
 
 ```swift
 await Project(root: "~/Desktop/Garden Tools") {
+    Metadata(
+        title: "Garden Tools",
+        author: "Tomas F"
+    )
+    Environment {
+        $0.tolerance = 0.2
+    }
+
     await Model("spade") { ... }
     await Model("flashlight") { ... }
-} environment: {
-    $0.tolerance = 0.2
 }
 ```
 
@@ -54,7 +60,7 @@ Both `Model` and `Project` accept options to customize output:
 ### Format
 Choose the output file format:
 
-- 2D: `.svg` or `.threeMF` (a 3D model created from thin extrusion)
+- 2D: `.svg` or `.threeMF`
 - 3D: `.stl` or `.threeMF`
 
 `.threeMF` is the default and preferred format due to its versatility. It supports materials and part metadata, stores multiple parts in one file and enables better integration with slicers and 3D printing tools. STL is supported for broader compatibility but lacks these features.
@@ -64,10 +70,13 @@ await Model("spade", options: .format3D(.stl)) { ... }
 ```
 
 ### Metadata
-Add metadata like title, description, and author, supported by 3MF:
+Metadata can be provided directly as ModelOptions, but also through `Metadata(...)` directives in the result builder:
 
 ```swift
-await Model("spade", options: .metadata(title: "Spade", description: "A nice spade for garden work")) { ... }
+await Model("spade") {
+    Metadata(title: "Spade", description: "A nice spade for garden work")
+    ...
+}
 ```
 
 ### Compression
