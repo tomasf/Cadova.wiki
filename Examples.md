@@ -52,7 +52,7 @@ await Model("swept-text") {
 
 ```swift
 await Model("loft") {
-    Loft(.resampled(.easeInOut)) {
+    Loft(interpolation: .easeInOut) {
         layer(z: 0) {
             Ring(outerDiameter: 20, innerDiameter: 12)
         }
@@ -108,7 +108,7 @@ await Model("table") {
     let topThickness = 1.0
     let size = Vector2D(5, 7)
 
-    Loft(.resampled(.smootherstep)) {
+    Loft(interpolation: .smootherstep) {
         layer(z: 0) { Circle(diameter: footDiameter) }
         layer(z: footHeight) { Circle(diameter: legDiameter) }
         layer(z: height) { Circle(diameter: legDiameter) }
