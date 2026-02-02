@@ -85,5 +85,30 @@ Control compression level for 3MF files. Higher compression reduces file size bu
 await Model("spade", options: .compression(.smallest)) { ... }
 ```
 
+## Programmatic API
+
+For GUI applications, servers, or other contexts where you need control over where and how files are saved, use `ModelFileGenerator` instead of `Model`.
+
+```swift
+let modelFile = try await ModelFileGenerator.build(named: "my-model") {
+    Box(x: 10, y: 10, z: 5)
+}
+
+let data = try await modelFile.data()           // Access raw bytes in memory
+try await modelFile.write(to: customURL)        // Write to a specific location
+let fileName = modelFile.suggestedFileName      // e.g., "my-model.3mf"
+```
+
+If you're building multiple models, create a `ModelFileGenerator` instance to benefit from caching:
+
+```swift
+let generator = ModelFileGenerator()
+
+let part1 = try await generator.build(named: "model1") { ... }
+let part2 = try await generator.build(named: "model2") { ... }
+```
+
+`ModelFileGenerator` accepts the same options and directives as `Model`, including `Metadata` and `Environment`.
+
 ## Cadova Viewer
 [Cadova Viewer](https://github.com/tomasf/CadovaViewer) is a macOS-native application designed to preview models created in Cadova. It watches your files and reloads automatically as they are regenerated. This makes it ideal for iterative modeling.
