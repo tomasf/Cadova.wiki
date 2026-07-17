@@ -1,9 +1,33 @@
-Welcome to the documentation for **Cadova**, a Swift-based DSL for creating precise, parametric 3D models — perfect for 3D printing, experimentation, and tooling.
+Cadova's documentation now lives in its **DocC catalog**, published automatically by the Swift Package Index:
 
-Cadova builds on the ideas of OpenSCAD, but replaces its limited language with the power and elegance of Swift. It’s inspired by SwiftUI and designed for developers who want a better way to build models through code. It's cross-platform and works on macOS, Linux and Windows.
+**[Read the Cadova documentation](https://swiftpackageindex.com/tomasf/Cadova/main/documentation/cadova)**
 
-These are the **conceptual** documentation pages — guides and explanations to help you understand how Cadova works, how to use it, and how to get the most out of it. For code-level documentation, see the built-in **DocC** documentation available within the source code.
+It includes a [Getting Started](https://swiftpackageindex.com/tomasf/Cadova/main/documentation/cadova/gettingstarted) guide, conceptual guides, and code examples. You can also browse it in Xcode.
 
-Read the [Getting Started](Getting-Started) page to learn how to start using Cadova. [What is Cadova?](What-is-Cadova%3F) explains more about Cadova and its advantages.
+## Viewer
 
-![image](https://github.com/user-attachments/assets/28b59a99-33bb-4b3e-9626-a41a82e9a5f5)
+- [Cadova Viewer](https://github.com/tomasf/CadovaViewer) — A native macOS 3MF viewer application. It watches your files and reloads automatically as they're regenerated, making it ideal for iterative modeling. It supports split views with independent cameras, interactive cross-sections and on-model measurements.
+
+## Libraries
+
+- [Helical](https://github.com/tomasf/Helical) — A Cadova library providing customizable threads, screws, bolts, nuts and related parts.
+- [Engage](https://github.com/tomasf/Engage) — A gear library for Cadova.
+- [Gridfinity-Cadova](https://github.com/tomasf/gridfinity-cadova) — A library for generating Gridfinity storage system components.
+
+Cadova itself is built on [Manifold-Swift](https://github.com/tomasf/manifold-swift), [Apus](https://github.com/tomasf/Apus), and [ThreeMF](https://github.com/tomasf/ThreeMF).
+
+## Models
+
+Real-world models built with Cadova:
+
+- [Filament Drain Line for Bambu H2 Series](https://github.com/tomasf/filament-drain-line) — A through-surface filament waste solution for Bambu H2-series printers.
+- [Nordic Advent Candle Bridge](https://github.com/tomasf/advent-candle-bridge) — A classic Nordic-style electric advent candle bridge, in 5- and 7-candle versions.
+- [Trash Can Dice Game](https://github.com/tomasf/dice-game) — A simple two-player tabletop dice game.
+- [Bestway Pool Foot](https://github.com/tomasf/bestway-pool-foot) — Replacement foot for Bestway Steel Pro MAX pool frame legs.
+- [Quencher Straw Clip](https://github.com/tomasf/quencher-straw-clip) — A clip that attaches to the handle of a Stanley Quencher and holds a straw in place.
+- [QR Code Sign](https://github.com/tomasf/qr-code-cadova) — Procedurally generates 3D printable QR code signs with an optional caption and stand.
+- [Spool Holder Storage](https://github.com/tomasf/spool-holder-storage) — Gridfinity-compatible storage for Bambu Lab spool holders.
+- [IKEA PLATSA Filament Spool Rack](https://github.com/tomasf/platsa-spool-rack) — A mount system for building a filament spool rack inside an IKEA PLATSA cabinet.
+- [Hole-Mount Keystone Module Holder](https://github.com/tomasf/keystone-hole-mount) — Securely mounts keystone modules in tabletops or panels up to 20 mm thick.
+- [Keystone Patch Panel](https://github.com/tomasf/keystone-patch-panel) — A 1U patch panel for keystone modules, in 10", 19", and half-rack widths.
+- [Keystone Box](https://github.com/tomasf/keystone-box) — An enclosure for mounting keystone modules, with 1 to 12 slot variants.
