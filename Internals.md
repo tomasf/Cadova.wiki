@@ -31,6 +31,6 @@ The final representation is concrete geometry; actual polygonal data. This is wh
 
 Generating concrete geometry is the most expensive part of the process, so Cadova avoids doing it more than once. Every geometry node that is evaluated is stored in a cache alongside its corresponding mesh. This makes repeated geometry use efficient.
 
-For example, if you create a `Circle(diameter: 10)` multiple times in different parts of a model, Given the same segmentation settings, Cadova will only generate the mesh once. Later, it reuses the cached result whenever it sees the same node again.
+For example, if you create a `Circle(diameter: 10)` multiple times in different parts of a model, given the same segmentation settings, Cadova will only generate the mesh once. Later, it reuses the cached result whenever it sees the same node again.
 
 Caching becomes even more important for compound shapes. If you subtract something from a complex object, and then reuse that object again in a different way, the shared parts of the node tree can still come from the cache. Evaluation happens progressively—each operation only rebuilds the parts it needs, using the rest from cache.
