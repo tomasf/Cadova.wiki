@@ -14,7 +14,7 @@ It includes a [Getting Started](https://swiftpackageindex.com/tomasf/Cadova/main
 - [Engage](https://github.com/tomasf/Engage) — A gear library for Cadova.
 - [Gridfinity-Cadova](https://github.com/tomasf/gridfinity-cadova) — A library for generating Gridfinity storage system components.
 
-Cadova itself is built on [Manifold-Swift](https://github.com/tomasf/manifold-swift), [Apus](https://github.com/tomasf/Apus), and [ThreeMF](https://github.com/tomasf/ThreeMF).
+Cadova itself is built on [Manifold-Swift](https://github.com/tomasf/manifold-swift), [Apus](https://github.com/tomasf/Apus), [Pelagos](https://github.com/tomasf/Pelagos), [Nodal](https://github.com/tomasf/Nodal) and [ThreeMF](https://github.com/tomasf/ThreeMF).
 
 ## Models
 
