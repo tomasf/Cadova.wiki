@@ -1,8 +1,8 @@
-Cadova's documentation now lives in its **DocC catalog**, published automatically by the Swift Package Index:
+Cadova's documentation now lives in its **DocC catalog**, published automatically with each release:
 
-**[Read the Cadova documentation](https://swiftpackageindex.com/tomasf/Cadova/main/documentation/cadova)**
+**[Read the Cadova documentation](https://cadova.org/docs)**
 
-It includes a [Getting Started](https://swiftpackageindex.com/tomasf/Cadova/main/documentation/cadova/gettingstarted) guide, conceptual guides, and code examples. You can also browse it in Xcode.
+It includes a [Getting Started](https://tomasf.github.io/Cadova/documentation/cadova/gettingstarted) guide, conceptual guides, and code examples. You can also browse it in Xcode.
 
 ## Viewer
 
