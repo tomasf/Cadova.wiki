@@ -24,6 +24,7 @@ Real-world models built with Cadova:
 - [Nordic Advent Candle Bridge](https://github.com/tomasf/advent-candle-bridge) — A classic Nordic-style electric advent candle bridge, in 5- and 7-candle versions.
 - [Trash Can Dice Game](https://github.com/tomasf/dice-game) — A simple two-player tabletop dice game.
 - [Bestway Pool Foot](https://github.com/tomasf/bestway-pool-foot) — Replacement foot for Bestway Steel Pro MAX pool frame legs.
+- [Bicycle](https://github.com/tomasf/Bicycle) – An experimental printable bicycle
 - [Quencher Straw Clip](https://github.com/tomasf/quencher-straw-clip) — A clip that attaches to the handle of a Stanley Quencher and holds a straw in place.
 - [QR Code Sign](https://github.com/tomasf/qr-code-cadova) — Procedurally generates 3D printable QR code signs with an optional caption and stand.
 - [Spool Holder Storage](https://github.com/tomasf/spool-holder-storage) — Gridfinity-compatible storage for Bambu Lab spool holders.
