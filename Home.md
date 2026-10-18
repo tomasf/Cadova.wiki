@@ -1,6 +1,6 @@
 <img width="300" height="155" align="right" src="https://github.com/user-attachments/assets/7ef2a3fd-dbad-42db-a8cb-b216f66eba2f" />
 
-Cadova's documentation now lives in its **DocC catalog**, published automatically with each release:
+Cadova's documentation lives in its **DocC catalog**, published automatically with each release:
 
 **[Read the Cadova documentation](https://cadova.org/docs)**
 
