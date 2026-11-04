@@ -6,9 +6,10 @@ Cadova's documentation lives in its **DocC catalog**, published automatically wi
 
 It includes a [Getting Started](https://tomasf.github.io/Cadova/documentation/cadova/gettingstarted) guide, conceptual guides, and code examples. You can also browse it in Xcode.
 
-## Viewer
+## Viewers
 
 - [Cadova Viewer](https://github.com/tomasf/CadovaViewer) — A native macOS 3MF viewer application. It watches your files and reloads automatically as they're regenerated, making it ideal for iterative modeling. It supports split views with independent cameras, interactive cross-sections and on-model measurements.
+- [Cadova for VS Code](https://github.com/tomasf/cadova-vscode) — A VS Code extension for generating and previewing models on every platform VS Code runs on. Generate and Preview actions appear above each `Model`, `Group` and `Project`, and the live preview offers cross-sections, measurements and a parts list. Install it from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=tomasf.cadova).
 
 ## Libraries
 
