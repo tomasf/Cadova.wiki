@@ -22,10 +22,10 @@ Cadova itself is built on [Manifold-Swift](https://github.com/tomasf/manifold-sw
 
 Real-world models built with Cadova:
 
-- [HomePod mini Wall Mount](https://github.com/tomasf/homepod-mini-wall-mount) — A two-part wall mount for the HomePod mini that hides the excess cable inside.
 - [Filament Drain Line for Bambu H2 Series](https://github.com/tomasf/filament-drain-line) — A through-surface filament waste solution for Bambu H2-series printers.
 - [Nordic Advent Candle Bridge](https://github.com/tomasf/advent-candle-bridge) — A classic Nordic-style electric advent candle bridge, in 5- and 7-candle versions.
 - [Trash Can Dice Game](https://github.com/tomasf/dice-game) — A simple two-player tabletop dice game.
+- [HomePod mini Wall Mount](https://github.com/tomasf/homepod-mini-wall-mount) — A two-part wall mount for the HomePod mini that hides the excess cable inside.
 - [Bestway Pool Foot](https://github.com/tomasf/bestway-pool-foot) — Replacement foot for Bestway Steel Pro MAX pool frame legs.
 - [Bicycle](https://github.com/tomasf/Bicycle) – An experimental printable bicycle
 - [Quencher Straw Clip](https://github.com/tomasf/quencher-straw-clip) — A clip that attaches to the handle of a Stanley Quencher and holds a straw in place.
