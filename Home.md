@@ -15,6 +15,7 @@ It includes a [Getting Started](https://tomasf.github.io/Cadova/documentation/ca
 
 - [Helical](https://github.com/tomasf/Helical) — A Cadova library providing customizable threads, screws, bolts, nuts and related parts.
 - [Engage](https://github.com/tomasf/Engage) — A gear library for Cadova.
+- [Prepress](https://github.com/tomasf/Prepress) — Prepares models for printing: per-object slicer settings that travel inside the 3MF, and printable components that are oriented and laid out on a platter automatically.
 - [Gridfinity-Cadova](https://github.com/tomasf/gridfinity-cadova) — A library for generating Gridfinity storage system components.
 
 Cadova itself is built on [Manifold-Swift](https://github.com/tomasf/manifold-swift), [Apus](https://github.com/tomasf/Apus), [Pelagos](https://github.com/tomasf/Pelagos), [Nodal](https://github.com/tomasf/Nodal) and [ThreeMF](https://github.com/tomasf/ThreeMF).
